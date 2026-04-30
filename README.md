@@ -141,34 +141,6 @@ npx stock-review-dhg install \
 
 ---
 
-## 安全建议：先做隔离验收
-
-如果你担心影响当前正在使用的 `clawd` / agent skill 目录，建议先做 **旁路真实验收**，不要一开始就装到正式 skill 目录。
-
-例如：
-
-```bash
-npx stock-review-dhg install \
-  --target /tmp/stock-review-dhg-real-check \
-  --python python3.12 \
-  --tushare-token YOUR_TUSHARE_TOKEN \
-  --em-api-key YOUR_EM_API_KEY \
-  --install-skill-dir /tmp/stock-review-dhg-skilldir-real-check
-```
-
-这样可以验证：
-
-- 安装流程是否成功
-- `.venv` 是否创建成功
-- `tushare/pandas` 是否安装成功
-- `check_tushare.py` 是否通过
-- `check_eastmoney.py` 是否通过
-- skill 文件是否正确复制
-
-同时**不会直接覆盖你当前正式在用的 skill 目录**。
-
----
-
 ## 安装器当前会做什么
 
 执行 `install` 时，当前安装器会依次完成：
