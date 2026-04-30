@@ -1,0 +1,11 @@
+{
+  "dataProvider": "tushare",
+  "hotspotProvider": "eastmoney",
+  "notes": {
+    "hotspotProviderOptions": ["eastmoney"],
+    "bundledSkills": [
+      "mx-finance-search",
+      "stock-market-hotspot-discovery"
+    ]
+  }
+}

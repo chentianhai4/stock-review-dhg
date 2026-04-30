@@ -1,0 +1,25 @@
+{
+  "name": "stock-review-dhg",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Public reusable A-share stock review workflow bundle with npx installers",
+  "type": "module",
+  "bin": {
+    "stock-review-dhg-init": "./installer/init.mjs",
+    "stock-review-dhg": "./installer/install.mjs"
+  },
+  "files": [
+    "README.md",
+    "SKILL.md",
+    "bundled-skills",
+    "references",
+    "scripts",
+    "templates",
+    "docs",
+    "installer",
+    "requirements.txt"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
